@@ -1,0 +1,10 @@
+<html>
+<body>
+    <h1>API Documentation</h1>
+    <ul>
+    {% for name, url in links.items() %}
+        <li><a href="{{ url }}">{{ name }}</a></li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
