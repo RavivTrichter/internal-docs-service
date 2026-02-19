@@ -7,7 +7,7 @@ templates = Jinja2Templates(directory="templates")
 
 DOCS_LINKS = {
     "getting-started": "/docs/getting-started",
-    "authentication": "/docs/api/authentication",  # BUG: should be /docs/api/auth
+    "authentication": "/docs/api/auth",  # BUG: should be /docs/api/auth
     "rate-limiting": "/docs/api/rate-limiting",
     "webhooks": "/docs/api/webhooks",
 }
